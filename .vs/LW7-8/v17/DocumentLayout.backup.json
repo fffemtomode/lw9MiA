@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62532825-ED7A-4305-A9EC-38F3B6DC927A}|InterestApp.Tests\\InterestApp.Tests.csproj|d:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\lw7-8\\interestapp.tests\\tests\\interestcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62532825-ED7A-4305-A9EC-38F3B6DC927A}|InterestApp.Tests\\InterestApp.Tests.csproj|solutionrelative:interestapp.tests\\tests\\interestcalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44A59E4-C902-400C-B02D-5FFD9E756659}|LW7-8\\LW7-8.csproj|d:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\lw7-8\\lw7-8\\services\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B44A59E4-C902-400C-B02D-5FFD9E756659}|LW7-8\\LW7-8.csproj|solutionrelative:lw7-8\\services\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44A59E4-C902-400C-B02D-5FFD9E756659}|LW7-8\\LW7-8.csproj|d:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\lw7-8\\lw7-8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B44A59E4-C902-400C-B02D-5FFD9E756659}|LW7-8\\LW7-8.csproj|solutionrelative:lw7-8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62532825-ED7A-4305-A9EC-38F3B6DC927A}|InterestApp.Tests\\InterestApp.Tests.csproj|d:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\lw7-8\\interestapp.tests\\interestapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62532825-ED7A-4305-A9EC-38F3B6DC927A}|InterestApp.Tests\\InterestApp.Tests.csproj|solutionrelative:interestapp.tests\\interestapp.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44A59E4-C902-400C-B02D-5FFD9E756659}|LW7-8\\LW7-8.csproj|d:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\lw7-8\\lw7-8\\lw7-8.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B44A59E4-C902-400C-B02D-5FFD9E756659}|LW7-8\\LW7-8.csproj|solutionrelative:lw7-8\\lw7-8.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B44A59E4-C902-400C-B02D-5FFD9E756659}|LW7-8\\LW7-8.csproj|d:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\lw7-8\\lw7-8\\interestapp.sln||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B44A59E4-C902-400C-B02D-5FFD9E756659}|LW7-8\\LW7-8.csproj|solutionrelative:lw7-8\\interestapp.sln||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\LW7-8\\Services\\Calculator.cs",
+              "RelativeDocumentMoniker": "LW7-8\\Services\\Calculator.cs",
+              "ToolTip": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\LW7-8\\Services\\Calculator.cs",
+              "RelativeToolTip": "LW7-8\\Services\\Calculator.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:49:17.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InterestCalculatorTests.cs",
+              "DocumentMoniker": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\InterestApp.Tests\\Tests\\InterestCalculatorTests.cs",
+              "RelativeDocumentMoniker": "InterestApp.Tests\\Tests\\InterestCalculatorTests.cs",
+              "ToolTip": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\InterestApp.Tests\\Tests\\InterestCalculatorTests.cs",
+              "RelativeToolTip": "InterestApp.Tests\\Tests\\InterestCalculatorTests.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAAwOIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:59:09.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InterestApp.Tests.csproj",
+              "DocumentMoniker": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\InterestApp.Tests\\InterestApp.Tests.csproj",
+              "RelativeDocumentMoniker": "InterestApp.Tests\\InterestApp.Tests.csproj",
+              "ToolTip": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\InterestApp.Tests\\InterestApp.Tests.csproj",
+              "RelativeToolTip": "InterestApp.Tests\\InterestApp.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T19:55:33.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InterestApp.sln",
+              "DocumentMoniker": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\LW7-8\\InterestApp.sln",
+              "RelativeDocumentMoniker": "LW7-8\\InterestApp.sln",
+              "ToolTip": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\LW7-8\\InterestApp.sln",
+              "RelativeToolTip": "LW7-8\\InterestApp.sln",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002855|",
+              "WhenOpened": "2025-11-18T19:56:22.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LW7-8.csproj",
+              "DocumentMoniker": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\LW7-8\\LW7-8.csproj",
+              "RelativeDocumentMoniker": "LW7-8\\LW7-8.csproj",
+              "ToolTip": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\LW7-8\\LW7-8.csproj",
+              "RelativeToolTip": "LW7-8\\LW7-8.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T19:07:21.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\LW7-8\\Program.cs",
+              "RelativeDocumentMoniker": "LW7-8\\Program.cs",
+              "ToolTip": "D:\\college\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\LW7-8\\LW7-8\\Program.cs",
+              "RelativeToolTip": "LW7-8\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T18:44:01.734Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
